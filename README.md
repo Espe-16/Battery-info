@@ -1,1 +1,1 @@
-# 503040-500mAh
+# Battery-info
